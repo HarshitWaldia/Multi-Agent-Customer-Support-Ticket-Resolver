@@ -1,4 +1,14 @@
 # 🧠 Multi-Agent Customer Support Ticket Resolver  
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://groq.com/"><img src="https://img.shields.io/badge/Groq-FF6B6B?style=for-the-badge&logo=ai&logoColor=white" alt="Groq"></a>
+  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"></a>
+  <a href="https://github.com/langchain-ai/langgraph"><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=graph&logoColor=white" alt="LangGraph"></a>
+  <a href="https://www.gradio.app/"><img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"></a>
+  <a href="https://python-dotenv.readthedocs.io/"><img src="https://img.shields.io/badge/.ENV-ECD53F?style=for-the-badge&logo=dotenv&logoColor=black" alt="dotenv"></a>
+  <img src="https://img.shields.io/badge/AI-Agentic%20System-blueviolet?style=for-the-badge" alt="Agentic AI">
+  <img src="https://img.shields.io/badge/Status-Production%20Ready-success?style=for-the-badge" alt="Status">
+</p>
 **LangGraph + Groq | Production-ready Agentic AI System**
 
 An end-to-end **agentic customer support system** that automatically analyzes, prioritizes, resolves, or escalates customer tickets using **LLM-powered agents** orchestrated via **LangGraph** and **Groq (LLaMA-3 70B)**.
